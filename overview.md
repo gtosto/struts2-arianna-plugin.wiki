@@ -44,7 +44,7 @@ To render the bread crumbs in your page you can use the `breadcrumbs` tag
   ...
 ```
 
-For a complete description of parameters see [parameters](parameters.md)
+For a complete description of parameters see [parameters](parameters)
 
 
 ## Examples ##
