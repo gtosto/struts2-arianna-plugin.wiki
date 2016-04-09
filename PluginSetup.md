@@ -2,7 +2,7 @@ To begin to use the arianna plugin just download the plugin ([available here](ht
 
 The plugin core functionalties are provided by an interceptor which needs to be added to your interceptor stack.
 Define the interceptor into your struts<sup>2</sup> package
-```
+```xml
 <interceptor name="breadCrumbs" class="xyz.timedrain.arianna.plugin.BreadCrumbInterceptor">
   <param name="defaultRewindMode">NEVER</param>
   <param name="defaultComparator">xyz.timedrain.arianna.plugin.NameComparator</param>
@@ -10,7 +10,7 @@ Define the interceptor into your struts<sup>2</sup> package
 ```
 
 and add it to your interceptor stack, i.e.
-```
+```xml
 <interceptor-stack name="myStack">
   <interceptor-ref name="defaultStack"/>
   <interceptor-ref name="breadCrumbs"/>
@@ -32,7 +32,7 @@ Avoid to set more than one <code>BreadCrumbInterceptor</code> instance on a sing
 </div></blockquote>
 
 To set the maximum number of bread crumbs the plugin should store, you have to set a global constant in **struts.xml** file
-```
+```xml
 <constant name="arianna:maxCrumbs" value="6"></constant>
 ```
 

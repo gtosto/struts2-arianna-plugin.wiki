@@ -10,7 +10,7 @@ The `@BreadCrumb` annotation can be used both at class or method level, and it c
 | afterAction| `boolean`    | no       | set to `true` if annotation should be processed _after_ the action invocation | false |
 
 To declare an action as one to track, by the plugin, you annotate the class as follows
-```
+```java
 @BreadCrumb("My Crumb Name")
 public class MyAction {
 
@@ -21,7 +21,7 @@ public class MyAction {
 ```
 
 or you can annotate the method that struts will call (by default the execute method)
-```
+```java
 public class MyAction {
 
   @BreadCrumb("My Crumb Name")
@@ -34,7 +34,7 @@ public class MyAction {
 when struts<sup>2</sup> invokes `MyAction` a crumb with name "My Crumb Name" is created and appended to the application's breadcrumb bar.
 
 If your actions are mapped to different methods of the same class they  can also be individually marked with different annotations
-```
+```java
 public class ActionClass {
 
   public String notTrackedMethod() {
@@ -56,7 +56,8 @@ when the actions mapped to `methodA` or `methodB` are called a crumb with name "
 ### Dynamic crumb names ###
 
 Bread crumbs names can also be OGNL expressions, just use the `%{ ... }` syntax to denote expressions.
-```
+
+```java
 @BreadCrumb("%{crumbName}")
 public class MyAction {
 
@@ -73,7 +74,7 @@ the plugin will then evaluate the OGNL expression against the action's value sta
 
 Sometimes you would give a name that is know only after the action execution, in this case setting the _afterAction_ atribute to `true` defer the expression evaluation to the end of the action execution (but before the view rendering).
 
-```
+```java
 @BreadCrumb(value="%{deferredName}", afterAction=true)
 public class MyAction {
 
@@ -95,7 +96,8 @@ public class MyAction {
 
 If not specified otherwise, each tracked action will use the rewind mode (and comparator class) defined by the breadcrumb interceptor, however both `rewind mode` and comparator can be overrided by any single annotation.
 To _force_ an action to have a particular behavior you can use the `rewind` and `comparator` attributes.
-```
+
+```java
 @BreadCrumb(value="Rewind to my last call", rewind=RewindMode.AUTO, comparator=ActionComparator.class)
 public class MyAction {
 

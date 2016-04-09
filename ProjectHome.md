@@ -15,13 +15,13 @@ It allow to _declaratively_ mark actions that you want to be rendered on a bread
 
 ---
 
-> read the [plugin setup](PluginSetup.md) to learn how to use the plugin
+> read the [[plugin setup|PluginSetup]] to learn how to use the plugin
 > or
-> see the live [showcase](http://arianna-plugin-showcase.appspot.com/tests/home.do) web application for an overview of plugin features.
+> see the live [showcase](http://arianna-plugin-showcase.appspot.com/simple/home.do) web application for an overview of plugin features.
 
 ---
 
-
+<!---
 
 <wiki:gadget url="http://google-code-feed-gadget.googlecode.com/svn/trunk/gadget.xml" up\_feeds="http://arianna-plugin.blogspot.com/atom.xml"  width="800" height="180" border="0"/>
 
@@ -29,3 +29,4 @@ It allow to _declaratively_ mark actions that you want to be rendered on a bread
 <a href='Hidden comment: 
 <wiki:gadget url="http://www.ohloh.net/p/488270/widgets/project_users.xml" height="100" border="0"/>
 '></a>
+--->

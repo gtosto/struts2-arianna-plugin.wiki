@@ -5,8 +5,8 @@ Frequently Asked Questions
 
 Just implement the `SessionAware` interface in your action then retrieve the `BreadCrumbTrail` from the session and rewind the trail to the position **-1**.
 For example:
-```
 
+```java
 import org.apache.struts2.interceptor.SessionAware;
 import xyz.timedrain.arianna.plugin.BreadCrumbInterceptor;
 import xyz.timedrain.arianna.plugin.BreadCrumbTrail;
@@ -31,6 +31,6 @@ public class RewindAction implements SessionAware {
 }
 ```
 
-## Can I change breadcrumb maximum crumbs at runtime ? ##
+## Can I change breadcrumb's maximum crumbs at runtime ? ##
 
 **Yes**, get the `BreadCrumTrail` from the session and call the `setMaxCrumbs` method.

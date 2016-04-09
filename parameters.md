@@ -48,7 +48,7 @@ The arianna-plugin provides 3 ready-to-use comparators
 #### User Defined Comparators ####
 if none of the built-in comparator meets your needs, you can also write your own custom comparator. Just implement the `java.util.Comparator<Crumb>` interface and write the desired logic.
 For example
-```
+```java
 public class MyComparator implements Comparator<Crumb>
 {
     public int compare(Crumb c1, Crumb c2) {

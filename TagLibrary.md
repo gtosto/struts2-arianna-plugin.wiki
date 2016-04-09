@@ -1,7 +1,7 @@
 At this moment the library is composed by a tag only.
 
 To use it add the following declaration to your JSP.
-```
+```xml
 <%@ taglib prefix="bc" uri="/struts-arianna-tags" %>
 ```
 
@@ -17,7 +17,7 @@ This tag just acts like an `<s:iterator>` tag iterating over the breadcrumbs tra
 ## Examples ##
 
 ### simple crumbs ###
-```
+```xml
 <%@taglib prefix="bc" uri="/struts-arianna-tags" %>
                      ...
 <bc:breadcrumbs var='c' status='s'>
@@ -33,7 +33,7 @@ More often you need to render links together with original request parameters.
 Unfortunately there is a well known problem when you need to build urls with arbitrary parameters (see [adding-parameters-from-a-map-to-a-url-tag](http://stackoverflow.com/questions/872375/struts2-adding-parameters-from-a-map-to-a-url-tag) for a discussion and possible solutions).
 
 The following code, however, shows how to build urls using JSTL core tags.
-```
+```xml
 <!-- add the jstl core tag library -->
 <%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
                      ...
@@ -57,4 +57,4 @@ The following code, however, shows how to build urls using JSTL core tags.
 </bc:breadcrumbs>
                      ...
 ```
-if you feel the code above too verbose, you can also resort to a tag library available [here](http://www.objectify.be/wordpress/?p=64) specifically designed to add arbitrary parameters to a URL in struts<sup>2</sup>
+if you feel the code above too verbose, you can also resort to a tag library available [here](http://www.objectify.be/wordpress/?p=64) specifically designed to add arbitrary parameters to a URL in Struts<sup>2</sup>

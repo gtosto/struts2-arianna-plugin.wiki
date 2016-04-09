@@ -45,18 +45,21 @@ This comparator checks the <i>action identity</i>, From its viewpoint two crumbs
 This comparator besides to check for <i>action identity</i> (like the Action Comparator does) will also check request parameter equalities.<br>
 </dd></blockquote>
 
-<h3>User Defined Comparators</h3>
+### User Defined Comparators
 
-If none of the built-in comparator meets your needs, you can also write your own custom comparator. Just implement the <code>java.util.Comparator&lt;Crumb&gt;</code> interface and write the desired logic.<br>
-<br>
-For example<br>
-<pre><code>public class MyComparator implements Comparator&lt;Crumb&gt;<br>
-{<br>
-    public int compare(Crumb c1, Crumb c2) {<br>
-      // my custom comparing logic<br>
-    }<br>
-}<br>
-</code></pre>
+If none of the built-in comparator meets your needs, you can also write your own custom comparator.
+Just implement the <code>java.util.Comparator&lt;Crumb&gt;</code> interface and write the desired logic.
+For example
+
+```java
+public class MyComparator implements Comparator<Crumb>
+{
+    public int compare(Crumb c1, Crumb c2) {
+      // your custom logic
+    }
+}
+```
+
 <blockquote>
 <b>Note</b>
 Any crumb comparator implementation must provide a public no-args constructor.<br>
