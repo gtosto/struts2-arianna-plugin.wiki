@@ -21,7 +21,7 @@ Action1 > Action2
 ```
 
 ## Crumb Comparator ##
-As we have seen above the plugin use a given comparator to check for [Crumb](Crumb.md)s equality.
+As we have seen above the plugin use a given comparator to check for [Crumb](Crumb)s equality.
 
 Even if you can write your own custom comparator,
 the arianna plugin provides 3 ready-to-use comparators:

@@ -9,17 +9,15 @@ It allow to _declaratively_ mark actions that you want to be rendered on a bread
   * configurable breadcrumb behaviour
 
 ## Requirements ##
-  * Struts 2.1.2+
-  * Java 1.5+
+  * Struts 2.1.2 or above
+  * Java 1.5 or above
 
 
 ---
 
-> read the [[plugin setup|PluginSetup]] to learn how to use the plugin
+> read the [plugin setup](PluginSetup) to learn how to use the plugin
 > or
 > see the live [showcase](http://arianna-plugin-showcase.appspot.com/simple/home.do) web application for an overview of plugin features.
-
----
 
 <!---
 

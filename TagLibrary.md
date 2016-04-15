@@ -12,7 +12,7 @@ To use it add the following declaration to your JSP.
 | `var` | no | the name used to reference the _crumb_ pushed into the Value Stack |
 | `status` | no | If specified, an instanceof `IteratorStatus` will be pushed into stack upon each iteration |
 
-This tag just acts like an `<s:iterator>` tag iterating over the breadcrumbs trail. At each iteration it will push into the Value Stack the [Crumb](Crumb.md).
+This tag just acts like an `<s:iterator>` tag iterating over the breadcrumbs trail. At each iteration it will push into the Value Stack the [Crumb](Crumb).
 
 ## Examples ##
 

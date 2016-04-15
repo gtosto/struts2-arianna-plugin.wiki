@@ -31,7 +31,7 @@ public class MyAction {
   }
 ```
 
-when struts<sup>2</sup> invokes `MyAction` a crumb with name "My Crumb Name" is created and appended to the application's breadcrumb bar.
+when struts<sup>2</sup> invokes `MyAction` a crumb with name "*My Crumb Name*" is created and appended to the application's breadcrumb bar.
 
 If your actions are mapped to different methods of the same class they  can also be individually marked with different annotations
 ```java
