@@ -56,7 +56,3 @@ public class MyComparator implements Comparator<Crumb>
     }
 }
 ```
-
-<a href='Hidden comment: 
-I"m very sorry for my English, so if someone wants to revise or rewrite these pages is welcome.
-'></a>

@@ -34,7 +34,7 @@ and the default comparator to use.
 Once the breadCrumbs interceptor is part of your interceptor's stack, just annotate with `@BreadCrumb` the actions and/or methods that you need to track.
 
 To render the bread crumbs in your page you can use the `breadcrumbs` tag
-```xml
+```jsp
 <%@ taglib prefix="bc" uri="/struts-arianna-tags" %>
   ...
 <bc:breadcrumbs var='c' status='s'>
@@ -44,7 +44,7 @@ To render the bread crumbs in your page you can use the `breadcrumbs` tag
   ...
 ```
 
-For a complete description of parameters see [parameters](parameters.md)
+For a complete description of parameters see the [parameters](parameters) wiki page
 
 
 ## Examples ##

@@ -1,5 +1,4 @@
 
 ---
 
-
-  * [Frequently Asked Questions](FAQ.md)
+  * [Frequently Asked Questions](FAQ)
