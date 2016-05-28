@@ -26,24 +26,14 @@ As we have seen above the plugin use a given comparator to check for [Crumb](Cru
 Even if you can write your own custom comparator,
 the arianna plugin provides 3 ready-to-use comparators:
 
-<dl>
-<blockquote><dt><b>Name Comparator</b></dt>
-<dt><code>xyz.timedrain.arianna.plugin.NameComparator</code></dt>
-<dd>
-A comparator that surprisingly just check crumb's name for equality.<br>
-</dd></blockquote>
+> **Name Comparator** xyz.timedrain.arianna.plugin.NameComparator
+> A comparator that surprisingly just check crumb's name for equality.
 
-<blockquote><dt><b>Action Comparator</b></dt>
-<dt><code>xyz.timedrain.arianna.plugin.ActionComparator</code></dt>
-<dd>
-This comparator checks the <i>action identity</i>, From its viewpoint two crumbs are equals when they have the same namespace, action name and method name only. It does't care about crumb name.<br>
-</dd></blockquote>
+> **Action Comparator** xyz.timedrain.arianna.plugin.ActionComparator
+> This comparator checks the <i>action identity</i>, From its viewpoint two crumbs are equals when they have the same namespace, action name and method name only. It does't care about crumb name.
 
-<blockquote><dt><b>Request Comparator</b></dt>
-<dt><code>xyz.timedrain.arianna.plugin.RequestComparator</code></dt>
-<dd>
-This comparator besides to check for <i>action identity</i> (like the Action Comparator does) will also check request parameter equalities.<br>
-</dd></blockquote>
+> **Request Comparator** xyz.timedrain.arianna.plugin.RequestComparator
+> This comparator besides to check for <i>action identity</i> (like the Action Comparator does) will also check request parameter equalities.
 
 ### User Defined Comparators
 
