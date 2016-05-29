@@ -39,7 +39,7 @@ The following code, however, shows how to build urls using JSTL core tags.
                      ...
 <bc:breadcrumbs var='c' status='s'>
     <!-- use the usual way to build the url for a struts action -->
-    <s:url var="surl" action="%{action}" namespace="%{namespace}" includeContext="false"/>
+    <s:url var="surl" namespace="%{namespace}" action="%{action}"  method="%{method}" includeContext="false"/>
 		
     <!-- use the tags: url and param to effectively build the url -->
     <c:url var="url" value="${surl}">
